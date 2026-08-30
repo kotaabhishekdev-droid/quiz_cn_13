@@ -1,0 +1,249 @@
+{
+  "quiz": {
+    "title": "Computer Networks - Routing Algorithms",
+    "topic": "Routing Algorithms",
+    "totalQuestions": 20,
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the primary purpose of a routing algorithm?",
+        "options": [
+          "Determine suitable paths for packets from source to destination",
+          "Convert bits into electrical signals",
+          "Assign MAC addresses",
+          "Encrypt application data"
+        ],
+        "answer": 0,
+        "explanation": "Routing algorithms determine paths through a network so packets can reach their destinations."
+      },
+      {
+        "id": 2,
+        "question": "Which two broad categories are commonly used to classify routing algorithms?",
+        "options": [
+          "Static and dynamic",
+          "Physical and electrical",
+          "Analog and digital",
+          "Local and application"
+        ],
+        "answer": 0,
+        "explanation": "Routing algorithms are commonly classified as static (non-adaptive) or dynamic (adaptive)."
+      },
+      {
+        "id": 3,
+        "question": "What is another name for a static routing algorithm?",
+        "options": [
+          "Non-adaptive routing",
+          "Adaptive routing",
+          "Flooding",
+          "Distance-vector routing"
+        ],
+        "answer": 0,
+        "explanation": "Static routing is also called non-adaptive routing because routes do not normally change in response to network conditions."
+      },
+      {
+        "id": 4,
+        "question": "What is a characteristic of dynamic or adaptive routing?",
+        "options": [
+          "Routes can change based on network conditions or topology information",
+          "Routes are permanently fixed",
+          "Routers never exchange information",
+          "It does not use routing tables"
+        ],
+        "answer": 0,
+        "explanation": "Adaptive routing can modify routes based on changes in topology, traffic, or other network information."
+      },
+      {
+        "id": 5,
+        "question": "Which routing algorithm sends an incoming packet on every outgoing link except the one on which it arrived?",
+        "options": [
+          "Flooding",
+          "Dijkstra's algorithm",
+          "Distance vector",
+          "Hierarchical routing"
+        ],
+        "answer": 0,
+        "explanation": "Flooding forwards copies of a packet over all eligible outgoing links, creating multiple copies."
+      },
+      {
+        "id": 6,
+        "question": "What is a major disadvantage of flooding?",
+        "options": [
+          "It can generate a very large number of duplicate packets",
+          "It cannot deliver packets",
+          "It requires no bandwidth",
+          "It always chooses the shortest path"
+        ],
+        "answer": 0,
+        "explanation": "Flooding can create many duplicate packets and consume substantial bandwidth and processing resources."
+      },
+      {
+        "id": 7,
+        "question": "Which technique can limit unnecessary duplicate packets in flooding?",
+        "options": [
+          "Hop count or sequence numbers",
+          "Increasing packet duplication",
+          "Removing destination addresses",
+          "Disabling all routing tables"
+        ],
+        "answer": 0,
+        "explanation": "A hop count, sequence number, or similar mechanism can prevent packets from circulating indefinitely and reduce duplicate processing."
+      },
+      {
+        "id": 8,
+        "question": "What is the basic idea of shortest-path routing?",
+        "options": [
+          "Choose a path with the lowest total cost according to a defined metric",
+          "Choose the path with the most routers",
+          "Always choose the physically longest path",
+          "Send packets to every neighbor"
+        ],
+        "answer": 0,
+        "explanation": "Shortest-path routing selects a route whose total metric, such as hop count or delay, is minimized."
+      },
+      {
+        "id": 9,
+        "question": "Which algorithm is commonly used to compute shortest paths from one source in a graph with nonnegative edge costs?",
+        "options": [
+          "Dijkstra's algorithm",
+          "Round-robin algorithm",
+          "CRC algorithm",
+          "Binary search"
+        ],
+        "answer": 0,
+        "explanation": "Dijkstra's algorithm computes shortest paths from a source to other nodes when edge costs are nonnegative."
+      },
+      {
+        "id": 10,
+        "question": "Which routing approach is based on routers maintaining distance information to destinations and exchanging that information with neighbors?",
+        "options": [
+          "Distance-vector routing",
+          "Flooding",
+          "Source routing only",
+          "Static routing"
+        ],
+        "answer": 0,
+        "explanation": "Distance-vector routing uses distance or cost estimates to destinations and exchanges routing information with neighboring routers."
+      },
+      {
+        "id": 11,
+        "question": "Which routing approach is associated with each router building a map of network topology and then calculating shortest paths?",
+        "options": [
+          "Link-state routing",
+          "Distance-vector routing",
+          "Flooding only",
+          "Random routing"
+        ],
+        "answer": 0,
+        "explanation": "Link-state routing distributes link-state information so routers can construct a topology map and calculate shortest paths."
+      },
+      {
+        "id": 12,
+        "question": "What is a common problem associated with basic distance-vector routing?",
+        "options": [
+          "Routing loops and the count-to-infinity problem",
+          "It cannot use metrics",
+          "It requires every router to know the complete topology initially",
+          "It cannot exchange information with neighbors"
+        ],
+        "answer": 0,
+        "explanation": "Distance-vector protocols can suffer from routing loops and count-to-infinity behavior during topology changes."
+      },
+      {
+        "id": 13,
+        "question": "What does the count-to-infinity problem describe?",
+        "options": [
+          "Slowly increasing incorrect distance estimates for an unreachable destination",
+          "A router counting the number of physical cables",
+          "A method for assigning IP addresses",
+          "A process that guarantees immediate convergence"
+        ],
+        "answer": 0,
+        "explanation": "After a failure, routers may repeatedly increase their distance estimates for a destination because of incorrect information from neighbors."
+      },
+      {
+        "id": 14,
+        "question": "Which technique can help reduce routing loops in distance-vector protocols?",
+        "options": [
+          "Split horizon",
+          "Increasing the hop count indefinitely",
+          "Removing sequence numbers",
+          "Broadcasting every packet to all networks"
+        ],
+        "answer": 0,
+        "explanation": "Split horizon prevents a router from advertising a route back through the interface from which it learned that route, reducing certain routing loops."
+      },
+      {
+        "id": 15,
+        "question": "What is routing convergence?",
+        "options": [
+          "The process by which routers reach a consistent view of network routes after a change",
+          "The process of converting analog signals to digital signals",
+          "The assignment of MAC addresses",
+          "The encryption of routing messages"
+        ],
+        "answer": 0,
+        "explanation": "Convergence occurs when routers have updated their routing information and reached a consistent routing state after a topology change."
+      },
+      {
+        "id": 16,
+        "question": "Why is fast convergence desirable?",
+        "options": [
+          "It reduces the time during which routers may use outdated or incorrect routes",
+          "It increases the number of routing loops",
+          "It prevents all routing updates",
+          "It removes the need for routing algorithms"
+        ],
+        "answer": 0,
+        "explanation": "Fast convergence helps the network recover quickly from failures and topology changes."
+      },
+      {
+        "id": 17,
+        "question": "What is hierarchical routing designed to improve?",
+        "options": [
+          "Scalability by dividing a large network into regions or levels",
+          "Physical cable speed only",
+          "Application-layer encryption",
+          "Frame error detection"
+        ],
+        "answer": 0,
+        "explanation": "Hierarchical routing reduces routing information and computation by organizing destinations into regions or levels."
+      },
+      {
+        "id": 18,
+        "question": "What is multicast routing concerned with?",
+        "options": [
+          "Finding paths for delivering packets from one source to multiple selected receivers",
+          "Sending a packet only to the source",
+          "Converting packets to frames",
+          "Assigning one MAC address to every device"
+        ],
+        "answer": 0,
+        "explanation": "Multicast routing builds delivery paths or trees from a source to a group of interested receivers."
+      },
+      {
+        "id": 19,
+        "question": "Which routing method can use multiple paths to a destination to improve load distribution or resilience?",
+        "options": [
+          "Multipath routing",
+          "Simple flooding only",
+          "Static single-path routing",
+          "Stop-and-Wait"
+        ],
+        "answer": 0,
+        "explanation": "Multipath routing maintains or selects multiple routes, which can improve resilience and sometimes distribute traffic."
+      },
+      {
+        "id": 20,
+        "question": "Which set contains important concepts associated with routing algorithms?",
+        "options": [
+          "Shortest path, flooding, distance vector, link state, hierarchical routing, and multicast routing",
+          "CRC, bit stuffing, framing, and MAC addressing only",
+          "HTML, CSS, DNS, and SMTP only",
+          "Encryption, compression, and presentation formats only"
+        ],
+        "answer": 0,
+        "explanation": "These are major routing concepts commonly studied at the Network layer."
+      }
+    ]
+  }
+}
